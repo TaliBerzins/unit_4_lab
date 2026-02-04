@@ -14,4 +14,5 @@ for i in range(num_cards):
     list_of_cards.pop(random_index)
     list_of_suits.pop(random_index)
 
-
+print(list_of_cards)
+print(list_of_suits)
